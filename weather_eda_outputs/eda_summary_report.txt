@@ -1,0 +1,31 @@
+KENYA WEATHER ANALYZER: EDA SUMMARY
+==================================================
+Dataset start date: 2020-01-01
+Dataset end date: 2026-10-28
+Number of daily records: 2493
+
+TEMPERATURE
+Average daily mean temperature: 19.04 °C
+Highest daily maximum temperature: 31.36 °C
+Lowest daily minimum temperature: 8.57 °C
+
+RAINFALL
+Total recorded rainfall: 5789.20 mm
+Average daily rainfall: 2.32 mm
+Highest daily rainfall: 63.20 mm
+
+DATA QUALITY
+Duplicate dates removed: 0
+Rows with invalid temperature relationships: 0
+Rows with negative rainfall: 0
+
+INTERPRETATION NOTES
+Annual totals from incomplete calendar years should not be compared
+directly with complete years.
+Unusually hot and wet days are identified using percentile thresholds.
+Statistical trends and correlations do not establish causation.
+This analysis describes Nairobi and cannot represent every region of Kenya.
+
+ANNUAL TEMPERATURE TREND
+Estimated trend: 0.253 °C per year
+Estimated change per decade: 2.53 °C per decade

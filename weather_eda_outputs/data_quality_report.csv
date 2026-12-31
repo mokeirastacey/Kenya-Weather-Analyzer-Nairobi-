@@ -1,0 +1,9 @@
+,Missing Values,Data Type
+date,0,"datetime64[us, UTC+03:00]"
+temperature_2m_mean,0,float64
+temperature_2m_max,0,float64
+temperature_2m_min,0,float64
+wind_speed_10m_max,0,float64
+rain_sum,0,float64
+precipitation_sum,0,float64
+precipitation_hours,0,float64
